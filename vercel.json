@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/(.*)", "destination": "https://warera-role-bot.fadehost.app/$1" }
+  ]
+}
